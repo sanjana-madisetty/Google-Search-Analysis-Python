@@ -1,39 +1,123 @@
-# Google Search Analysis Using Python
+# 🌍 Google Search Trends Analysis Using Python
 
-## Project Overview
-This mini project analyzes Google search trends using Python and Google Trends data. It explores search popularity, regional interest, and changes in search behavior over time.
+An end-to-end data analytics project that explores Google search interest in **Cloud Computing across India** using Python, data analysis, and interactive visualizations.
 
-## Objective
-To understand Google search patterns and identify useful insights through data analysis and visualization.
+## 📌 Project Overview
 
-## Technologies Used
+This project analyzes Google Trends data to understand how public interest in Cloud Computing changes over time and across different regions in India.
+
+The project includes exploratory data analysis, visualizations, and an interactive Streamlit dashboard.
+
+## 🎯 Objectives
+
+- Analyze weekly search interest trends.
+- Identify peak search interest periods.
+- Explore regional search interest across India.
+- Build an interactive dashboard for data exploration.
+
+## 🛠️ Technologies Used
+
 - Python
-- Google Colab
 - Pandas
 - Matplotlib
 - Seaborn
+- Plotly
+- Streamlit
 - Pytrends
+- Google Colab
 
-## Analysis Performed
-- Search interest over time
-- Maximum and minimum search interest
-- Average search interest
-- Monthly search analysis
+## 📊 Project Features
+
+### 1. Data Analysis
+- Data collection using Pytrends.
+- Data cleaning and preprocessing.
+- Exploratory Data Analysis (EDA).
+- Weekly and regional trend analysis.
+
+### 2. Visualizations
+
+**Search Trend Analysis**
+
+![Trend Analysis](trend_analysis.png)
+
+**Regional Search Analysis**
+
+![Regional Analysis](regional_analysis.png)
+
+### 3. Interactive Streamlit Dashboard
+
+The dashboard includes:
+- KPI metrics
+- Weekly search trends
+- Monthly search trends
 - Top 10 search periods
-- Regional search interest
-- Related search queries
-- Keyword suggestions
+- Regional search analysis
+- Date filters
+- CSV data download
 
-## Visualizations
-- Search interest line chart
-- Search popularity bar chart
-- Regional search interest chart
+👉 [Explore Dashboard Source Code](Google_Search_Analysis_Dashboard/)
 
-## Dataset
-Google Trends data for the keyword **Cloud Computing**, filtered to India over the last 12 months.
+## 📁 Project Structure
 
-## Conclusion
-The project demonstrates how Python can be used to collect, analyze, and visualize search trend data to identify patterns and generate insights.
+```text
+Google-Search-Analysis-Python/
+│
+├── Google_Search_Analysis.ipynb
+├── Google_Search_Analysis.csv
+├── Google_Search_Analysis_Project.zip
+├── trend_analysis.png
+├── regional_analysis.png
+├── README.md
+│
+└── Google_Search_Analysis_Dashboard/
+    ├── README.md
+    ├── app.py
+    ├── Google_Search_Analysis.csv
+    ├── regional_search_data.csv
+    └── requirements.txt
+```
 
-## Author
-B.Tech – Computer Science and Engineering (Data Science)
+## 🚀 Run the Dashboard Locally
+
+Clone the repository:
+
+```bash
+git clone https://github.com/sanjana-madisetty/Google-Search-Analysis-Python.git
+```
+
+Navigate to the dashboard folder:
+
+```bash
+cd Google-Search-Analysis-Python/Google_Search_Analysis_Dashboard
+```
+
+Install dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+Run the application:
+
+```bash
+python -m streamlit run app.py
+```
+
+## 📈 Key Learning Outcomes
+
+- Practical experience with Python data analysis.
+- Data cleaning and exploratory data analysis.
+- Creating meaningful data visualizations.
+- Building interactive dashboards using Streamlit.
+- Organizing and publishing projects on GitHub.
+
+## 👩‍💻 Author
+
+**Sanjana Madisetty**
+
+- GitHub: [sanjana-madisetty](https://github.com/sanjana-madisetty)
+- LinkedIn: [Connect with me](https://www.linkedin.com/in/madisetty-sanjana-26071536b/)
+
+---
+
+⭐ If you find this project interesting, feel free to explore the repository!
